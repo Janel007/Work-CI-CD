@@ -1,3 +1,3 @@
-# Guide du club
+# Guide modifié
 
 Le club se réunit chaque mercredi.
